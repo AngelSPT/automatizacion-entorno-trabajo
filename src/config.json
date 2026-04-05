@@ -1,0 +1,18 @@
+{
+  "master_paths": [
+    "C:/PROYECTOS",
+    "\\\\wsl$\\Ubuntu\\home\\angel\\proyectos",
+    "\\\\wsl$\\Ubuntu\\opt\\odoo-projects"
+  ],
+  "fixed_apps": [
+    {
+      "name": "Google Chrome",
+      "exec": "start chrome"
+    },
+    {
+      "name": "Microsoft Teams (Nuevo)",
+      "exec": "start msteams:"
+    }
+  ],
+  "delay_seconds": 2
+}
