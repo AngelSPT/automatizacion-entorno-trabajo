@@ -1,0 +1,22 @@
+# Binarios y Compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+build/
+
+# Dependencias
+vendor/
+node_modules/
+
+# IDEs y Configuración Local
+.vscode/
+.idea/
+.env
+debug_log.txt
+
+# Carpetas de Recursos Locales (Solicitado por usuario)
+docs/
+images/
